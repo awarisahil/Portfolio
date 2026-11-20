@@ -9,7 +9,7 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/sahil-awari-b42214254/',
   availability: 'open to full-stack roles & freelance work',
   aboutLead:
-    'Full-stack developer with 1 year 7 months of professional experience, shipping web applications across defence training, smart infrastructure and AI-powered platforms.',
+    'Full-stack developer with 1 year 9 months of professional experience, shipping web applications across defence training, smart infrastructure and AI-powered platforms.',
   aboutBody: [
     'I work across the whole stack — RESTful API design, WebSocket-based real-time systems, JWT authentication, Redis caching and SQL/NoSQL data modelling. From a containerised shooting range for the Indian Army to a live auction engine built for high-concurrency bids, I turn complex requirements into fast, secure, usable software.',
     'Strong foundation in OOP, MVC architecture, Agile methodologies and secure application development. Currently a Software Developer at Botplus LLP, Pune.',
@@ -30,7 +30,7 @@ export const marqueeItems = [
 ];
 
 export const stats = [
-  { value: 1.7, decimals: 1, suffix: '+', label: 'Years of experience' },
+  { value: 1.9, decimals: 1, suffix: '+', label: 'Years of experience' },
   { value: 6, decimals: 0, suffix: '+', label: 'Projects delivered' },
   { value: 3, decimals: 0, suffix: '', label: 'Industry domains' },
   { value: 10000, decimals: 0, suffix: '+', label: 'Records engineered' },
@@ -40,8 +40,8 @@ export const experience = {
   role: 'Software Developer',
   company: 'Botplus LLP',
   place: 'Pune, Maharashtra',
-  period: 'mar 2025 — sep 2026',
-  duration: '1 yr 7 mos · full-time',
+  period: 'mar 2025 — nov 2026',
+  duration: '1 yr 9 mos · full-time',
   note: 'Full-time product engineering across defence, smart-city and AI domains — owning features end to end, from schema to UI.',
   projects: [
     {
