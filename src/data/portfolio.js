@@ -9,10 +9,10 @@ export const profile = {
   linkedin: 'https://www.linkedin.com/in/sahil-awari-b42214254/',
   availability: 'open to full-stack roles & freelance work',
   aboutLead:
-    'Full-stack developer with 1 year 9 months of professional experience, shipping web applications across defence training, smart infrastructure and AI-powered platforms.',
+    'Full-stack developer with 1 year 10 months of professional experience, shipping web applications across defence training, agri-tech and healthcare.',
   aboutBody: [
     'I work across the whole stack — RESTful API design, WebSocket-based real-time systems, JWT authentication, Redis caching and SQL/NoSQL data modelling. From a containerised shooting range for the Indian Army to a live auction engine built for high-concurrency bids, I turn complex requirements into fast, secure, usable software.',
-    'Strong foundation in OOP, MVC architecture, Agile methodologies and secure application development. Currently a Software Developer at Botplus LLP, Pune.',
+    'Currently a Software Developer at Botplus LLP, Pune, building with Java, Spring Boot, React.js and Node.js.',
   ],
 };
 
@@ -31,7 +31,7 @@ export const marqueeItems = [
 
 export const stats = [
   { value: 1.9, decimals: 1, suffix: '+', label: 'Years of experience' },
-  { value: 6, decimals: 0, suffix: '+', label: 'Projects delivered' },
+  { value: 7, decimals: 0, suffix: '+', label: 'Projects delivered' },
   { value: 3, decimals: 0, suffix: '', label: 'Industry domains' },
   { value: 10000, decimals: 0, suffix: '+', label: 'Records engineered' },
 ];
@@ -40,43 +40,45 @@ export const experience = {
   role: 'Software Developer',
   company: 'Botplus LLP',
   place: 'Pune, Maharashtra',
-  period: 'mar 2025 — nov 2026',
-  duration: '1 yr 9 mos · full-time',
-  note: 'Full-time product engineering across defence, smart-city and AI domains — owning features end to end, from schema to UI.',
+  period: 'Mar 2025 — Present',
+  duration: '1 yr 10 mos · full-time',
+  note: 'Full-time product engineering across defence, agri-tech and healthcare — owning features end to end, from schema to UI.',
   projects: [
     {
       num: '01',
       tag: 'Defence',
       title: 'Shooting Range Training System',
-      sub: 'Indian Army — Containerised Mobile Shooting Range (10 m, 02 Lane)',
+      sub: 'Indian Army — Containerised Mobile Shooting Range (10 m, 2-Lane)',
       points: [
-        'Developed end-to-end software for recruit training using React.js and Spring Boot.',
-        'Built a real-time operator dashboard — virtual target control, lane management, live shot visualisation and After-Action Review with shot-by-shot playback & score reporting.',
-        'Implemented trainee management supporting 10,000+ records with session history, weapon assignment and multi-module training (CQB, Moving Targetry, Known-Distance Range).',
-        'Designed RESTful APIs integrating software controls with hardware target systems — single-station command & control with wireless tablet PC support.',
+        'Developed full-stack software for an Indian Army training system using React.js and Spring Boot, supporting recruit training operations.',
+        'Built a real-time operator dashboard for virtual target control, lane management, shot visualisation and After-Action Review (AAR).',
+        'Implemented AAR with shot-by-shot playback, performance analysis and score reporting.',
+        'Developed trainee management for 10,000+ records, including session history, weapon assignments and modules such as CQB, Moving Targetry and Known-Distance Range.',
+        'Designed RESTful APIs to integrate software controls with hardware target systems, enabling centralised command and control with wireless tablet PC support.',
       ],
     },
     {
       num: '02',
-      tag: 'Smart Infrastructure',
-      title: 'Smart Parking System',
-      sub: 'Real-time slot management platform',
+      tag: 'Agri-Tech',
+      title: 'RADA Robotics Website',
+      sub: 'Agricultural drone company — spraying drones, services, pilot training & farm education',
+      link: 'https://radarobotics.com/',
       points: [
-        'Built a real-time system with React.js and Spring Boot — live slot availability tracking, automated allocation and JWT-based secure authentication.',
-        'Designed RESTful APIs for slot reservation, status updates and usage reporting with role-based access control for admins, attendants and users.',
-        'Developed an automated slot allocation engine that reduced manual intervention — improving parking turnover and user experience.',
+        'Developed the company website for RADA Robotics Pvt Ltd, presenting agricultural spraying drones, drone services, certified pilot training and farm education to farmers across India.',
+        'Built a responsive, SEO-friendly layout with optimised WebP imagery and Open Graph/Twitter metadata for faster loading and rich link sharing.',
+        'Created a DGCA knowledge hub section to educate farmers and aspiring drone pilots, and deployed the site to a live production domain.',
       ],
     },
     {
       num: '03',
-      tag: 'AI Platform',
-      title: 'AI-Powered Campaign Planner',
-      sub: 'Automated campaign creation & audience targeting',
-      link: 'http://65.21.8.185:9751/',
+      tag: 'Healthcare',
+      title: 'Blood Bank Management System',
+      sub: 'Donor registration, blood inventory & request processing',
       points: [
-        'Developed an intelligent planner with React.js and an AI-powered Python backend for automated campaign creation and audience targeting recommendations.',
-        'Integrated REST APIs bridging the React frontend with Python ML services — real-time analytics and audience segmentation workflows.',
-        'Built campaign performance dashboards with visual analytics — track reach, engagement and conversion metrics in real time.',
+        'Developed a full-stack system for donor registration, blood inventory management and blood request processing.',
+        'Designed REST APIs for donor management, blood group-wise inventory tracking and request handling.',
+        'Implemented secure authentication and role-based access control to manage application permissions.',
+        'Built responsive React.js interfaces for donor search and blood availability tracking, and deployed the app to a live hosting environment for public access.',
       ],
     },
   ],
@@ -84,13 +86,40 @@ export const experience = {
 
 export const projects = [
   {
+    name: 'TransitionGap',
+    language: 'WordPress',
+    tech: ['WordPress', 'Elementor', 'Google Site Kit'],
+    description:
+      'Industry insights platform covering 10 sectors (Technology, Auto, Energy, Finance, Health, Real Estate, Farming and more) with category navigation, search and user login. Authored problem-statement and solution write-ups on legal-tech, compliance and smart parking.',
+    github: null,
+    live: 'https://transitiongap.com/',
+  },
+  {
+    name: 'Live Auction Platform',
+    language: 'Java',
+    tech: ['Java', 'Spring Boot', 'React', 'WebSockets', 'Redis'],
+    description:
+      'Real-time auction platform with live bid updates, countdown timers and notifications. Redis caching and idempotency controls prevent duplicate bids, with transaction integrity checks for consistent auction records.',
+    github: null,
+    live: null,
+  },
+  {
     name: 'walkAndTalkEvent',
     language: 'TypeScript',
     tech: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Prisma', 'JWT'],
     description:
-      'Event management and ticket booking platform — role-based flows for admins and customers, ticket requests with approval and rejection, payment records with automatic ticket generation.',
+      'Event management and ticket booking platform — admin and customer workflows, ticket requests with approval and rejection, payment records with automatic ticket generation, JWT auth with role-based authorisation and Zod validation.',
     github: 'https://github.com/awarisahil/walkAndTalkEvent',
-    live: 'http://65.21.8.185:5050/',
+    live: 'https://walkandtalk.duckdns.org/',
+  },
+  {
+    name: 'Smart Parking Management System',
+    language: 'Java',
+    tech: ['Java', 'Spring Boot', 'React', 'REST APIs', 'JWT', 'SQL'],
+    description:
+      'Parking application with real-time slot availability, automated slot allocation and reservation management. REST APIs for reservations, slot status and usage reporting, secured with JWT and role-based access for admins, attendants and users.',
+    github: null,
+    live: null,
   },
   {
     name: 'proposal-making-system',
@@ -120,26 +149,14 @@ export const projects = [
 ];
 
 export const skills = [
-  {
-    title: 'Languages',
-    items: ['Java', 'JavaScript (ES6+)', 'TypeScript', 'Python', 'C', 'C++'],
-  },
-  {
-    title: 'Frontend',
-    items: ['React.js', 'HTML5', 'CSS3', 'REST API Integration'],
-  },
+  { title: 'Languages', items: ['Java', 'JavaScript (ES6+)', 'TypeScript', 'Python', 'C', 'C++'] },
+  { title: 'Frontend', items: ['React.js', 'HTML5', 'CSS3'] },
   {
     title: 'Backend',
     items: ['Spring Boot', 'Node.js', 'Express.js', 'Hibernate ORM', 'Prisma ORM', 'WebSockets', 'RESTful APIs', 'Zod'],
   },
-  {
-    title: 'Databases',
-    items: ['MySQL', 'PostgreSQL', 'MongoDB', 'Redis'],
-  },
-  {
-    title: 'Tools & Practices',
-    items: ['Git', 'JWT', 'Postman', 'MVC Architecture', 'Agile', 'RBAC', 'Real-time Systems', 'Secure Development'],
-  },
+  { title: 'Databases', items: ['MySQL', 'PostgreSQL', 'MongoDB', 'Redis'] },
+  { title: 'Tools & Practices', items: ['Git', 'Postman', 'JWT', 'WordPress', 'MVC Architecture', 'Agile'] },
 ];
 
 export const education = [
